@@ -4,68 +4,75 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>بيت الأسماك طنطا</title>
-<meta name="claude:search" content="موقع مطعم مأكولات بحرية فخم لبيت الأسماك في طنطا مقسم لأربع صفحات: الرئيسية بحركة سكرول وعناصر ثلاثية الأبعاد، المنيو الكامل بالأسعار والبحث، العروض والصور، والحجز والمواعيد والعنوان. ألوان أسود وذهبي من هوية المطعم مع أزرق البحر وبرتقالي الأكل. Seafood restaurant website, Arabic RTL menu and booking.">
-<meta name="description" content="بيت الأسماك طنطا: مأكولات بحرية ومشويات وصواني لمّة. المنيو بالأسعار، العروض، والحجز. الاستاد أمام شارع 306، يوميًا 12 الظهر لـ 12 بالليل.">
+<meta name="claude:search" content="موقع مطعم مأكولات بحرية فخم لبيت الأسماك في طنطا بأربع صفحات: الرئيسية، المنيو الكامل بالأسعار مع سلة طلب تحسب الإجمالي، العروض والصور، والحجز والمواعيد والعنوان. حركة سكرول وعناصر ثلاثية الأبعاد بألوان أسود وذهبي مع أزرق البحر وبرتقالي الأكل. Seafood restaurant website with order cart, Arabic RTL.">
+<meta name="description" content="بيت الأسماك طنطا: مأكولات بحرية ومشويات وصواني لمّة. المنيو بالأسعار واطلب أونلاين. الاستاد أمام شارع ٣٠٦، يوميًا من ١٢ الظهر لـ ١٢ بالليل.">
 <link rel="icon" href="img/logo-t.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* brand: logo black + gold; sea blue and citrus orange from the food photos */
-:root{--blk:#070707;--card:#121110;--gold:#f2b51d;--gold2:#ffd45c;--sea:#0b3556;--deep:#06213a;--orange:#ff7a1a;--mute:#c9c2b3;--line:#f2b51d2e}
+:root{--blk:#070707;--card:#121110;--gold:#f2b51d;--gold2:#ffd45c;--sea:#0b3556;--deep:#06213a;--orange:#ff7a1a;--mute:#c9c2b3;--line:#f2b51d2e;--hh:70px}
 *{box-sizing:border-box;min-width:0}
-html{overflow-x:clip;scroll-padding-top:120px}
+html{overflow-x:clip;scroll-padding-top:140px}
 body{margin:0;background:var(--blk);color:#fff;font:17px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Lalezar,"IBM Plex Sans Arabic",sans-serif;font-weight:400;line-height:1.1;margin:0}
-h2{font-size:clamp(36px,6vw,76px)}
+h1,h2{font-family:Lalezar,"IBM Plex Sans Arabic",sans-serif;font-weight:400;line-height:1.1;margin:0}
+h3{font:700 19px/1.4 "IBM Plex Sans Arabic",sans-serif;margin:0}
+h2{font-size:clamp(34px,5.6vw,70px)}
 img{display:block;max-width:100%}
 a{color:inherit}.wrap{max-width:1240px;margin:auto;padding-inline:20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:700 16px "IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:2px solid currentColor;cursor:pointer;background:none;color:inherit;transition:transform .25s,background .25s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font:700 16px "IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:2px solid currentColor;cursor:pointer;background:none;color:inherit;transition:transform .25s,background .25s}
 .btn:hover{transform:translateY(-2px)}.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--blk)}.btn.gold:hover{background:var(--gold2)}
+.btn svg{width:20px;height:20px}
 :focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
 .lead{color:var(--mute);max-width:36em;font-size:clamp(16px,1.5vw,19px)}
-.sec{padding:clamp(64px,9vw,120px) 0;position:relative}
-.rv{opacity:0;transform:translateY(36px)}
-[data-view]{display:none}[data-view].on{display:block}
+.sec{padding:clamp(60px,8vw,110px) 0;position:relative}
+.rv{opacity:0;transform:translateY(32px)}
+[data-view]{display:none}[data-view].on{display:block;animation:vin .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes vin{from{opacity:0;transform:translateY(18px)}}
 .note{font-size:13px;color:#8d8778}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.topbar{background:var(--gold);color:var(--blk);font-size:14px;font-weight:500;position:relative;z-index:61}
-.topbar .wrap{display:flex;gap:22px;align-items:center;min-height:36px;flex-wrap:wrap}
+.topbar{background:var(--gold);color:var(--blk);font-size:14px;font-weight:500}
+.topbar .wrap{display:flex;gap:22px;align-items:center;min-height:34px;flex-wrap:wrap}
 .topbar a{text-decoration:none}.topbar .push{margin-inline-start:auto;font-weight:700}
-.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#0a7a3e;box-shadow:0 0 0 4px #0a7a3e33;margin-inline-end:8px}.closed .dot{background:#b3261e;box-shadow:0 0 0 4px #b3261e33}
-header{position:sticky;top:0;z-index:60;background:#070707e6;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;gap:26px;height:70px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#18b866;box-shadow:0 0 0 4px #18b86633;margin-inline-end:7px;vertical-align:middle}.closed .dot{background:#e5483b;box-shadow:0 0 0 4px #e5483b33}
+.topbar .dot{background:#0a7a3e;box-shadow:0 0 0 4px #0a7a3e33}.topbar .closed .dot{background:#b3261e}
+header{position:sticky;top:0;z-index:60;background:#070707eb;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:22px;height:var(--hh)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto;font:25px Lalezar,sans-serif;color:var(--gold)}
 .brand img{width:42px}
-.nav{display:flex;gap:6px}
-.nav a{text-decoration:none;padding:8px 16px;border-radius:999px;font-weight:500;color:#ddd}
-.nav a[aria-current=page]{background:#f2b51d22;color:var(--gold)}
-.nav a:hover{color:var(--gold2)}
+.nav{display:flex;gap:4px}
+.nav a{text-decoration:none;padding:8px 15px;border-radius:999px;font-weight:500;color:#ddd;transition:background .25s,color .25s}
+.nav a[aria-current=page]{background:#f2b51d22;color:var(--gold)}.nav a:hover{color:var(--gold2)}
 header .btn{min-height:42px;padding:0 18px;font-size:15px}
+.hst{display:none;font-size:12.5px;color:#cfc8b8;white-space:nowrap}
 .tabbar{display:none}
 @media(max-width:860px){
- .topbar .hide{display:none}.nav,header .btn{display:none}
- .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;inset:auto 0 0;z-index:70;background:#0c0c0cf2;backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
- .tabbar a{display:grid;justify-items:center;gap:2px;text-decoration:none;font-size:12.5px;color:#aaa;padding:6px 0;border-radius:14px}
+ :root{--hh:58px}
+ .topbar{display:none}.nav,header .btn{display:none}.hst{display:block}
+ .brand{font-size:22px}.brand img{width:36px}
+ .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;inset:auto 0 0;z-index:70;background:#0c0c0cf2;backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:5px 6px calc(5px + env(safe-area-inset-bottom))}
+ .tabbar a{display:grid;justify-items:center;gap:1px;text-decoration:none;font-size:12px;color:#aaa;padding:5px 0;border-radius:14px}
  .tabbar a[aria-current=page]{color:var(--gold);background:#f2b51d18}
- .tabbar svg{width:23px;height:23px}
- body{padding-bottom:74px}
+ .tabbar svg{width:22px;height:22px}
+ body{padding-bottom:66px}
 }
 </style>
 <div class="topbar"><div class="wrap">
-  <span id="status"><span class="dot"></span><span id="stxt">يوميًا من 12 الظهر لـ 12 بالليل</span></span>
-  <span class="hide">الاستاد، أمام شارع 306، طنطا</span>
-  <span class="hide">صالة، تيك أواي، ودليفري</span>
+  <span class="status"><span class="dot"></span><span class="stxt">يوميًا من ١٢ الظهر لـ ١٢ بالليل</span></span>
+  <span>الاستاد، أمام شارع ٣٠٦، طنطا</span><span>صالة وتيك أواي ودليفري</span>
   <a class="push" href="tel:01024267305" dir="ltr">0102 426 7305</a>
 </div></div>
 <header><div class="wrap">
   <a class="brand" href="#home"><img src="img/logo-t.webp" alt="">بيت الأسماك</a>
-  <nav class="nav" aria-label="صفحات الموقع"><a href="#home">الرئيسية</a><a href="#menu">المنيو</a><a href="#offers">العروض والصور</a><a href="#visit">الحجز والمكان</a></nav>
-  <a class="btn gold" href="#visit">احجز ترابيزة</a>
+  <span class="hst status"><span class="dot"></span><span class="stxt"></span></span>
+  <nav class="nav" aria-label="صفحات الموقع"><a href="#home">الرئيسية</a><a href="#menu">المنيو واطلب</a><a href="#offers">العروض والصور</a><a href="#visit">الحجز والمكان</a></nav>
+  <a class="btn gold" href="#menu">اطلب دلوقتي</a>
 </div></header>
 <nav class="tabbar" aria-label="صفحات الموقع">
   <a href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>الرئيسية</a>
@@ -77,38 +84,57 @@ header .btn{min-height:42px;padding:0 18px;font-size:15px}
 <!-- ================= HOME ================= -->
 <main data-view="home">
 <style>
-#hero{height:200vh}
-.stage{position:sticky;top:0;height:100vh;overflow:hidden;perspective:1200px}
-.stage .bg{position:absolute;inset:-4%;background:url(img/g-interior.webp) center/cover;transform-origin:62% 60%;will-change:transform,filter}
-.stage .shade{position:absolute;inset:0;background:radial-gradient(ellipse at 60% 40%,transparent 0,#000a 70%),linear-gradient(0deg,#070707 2%,transparent 45%)}
-.door{position:absolute;top:0;bottom:0;width:50.5%;background:linear-gradient(90deg,#0b0b0b,#1b1408);z-index:3;display:grid;place-items:center;will-change:transform}
-.door.r{right:0;border-left:1px solid #f2b51d55}.door.l{left:0;border-right:1px solid #f2b51d55}
-.door::after{content:"";position:absolute;top:50%;width:9px;height:110px;border-radius:6px;background:linear-gradient(var(--gold2),#9a6c08);transform:translateY(-50%)}
-.door.r::after{left:24px}.door.l::after{right:24px}
-.door img{width:min(30vw,280px)}.door.l img{transform:scaleX(-1);opacity:.22}
-.copy{position:absolute;inset:auto 0 14vh;z-index:2;text-align:center;padding-inline:16px}
-.copy h1{font-size:clamp(60px,12vw,176px);color:var(--gold);text-shadow:0 10px 60px #000}
-.copy p{margin:6px auto 24px;font-size:clamp(17px,2.1vw,24px);max-width:28em;color:#f3eadb}
-.copy .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.fish3d{position:absolute;z-index:4;width:min(40vw,460px);top:16%;left:6%;pointer-events:none;filter:drop-shadow(0 40px 40px #000c)}
-.hint{position:absolute;z-index:5;bottom:24px;left:50%;transform:translateX(-50%);font-size:14px;color:var(--mute);display:grid;justify-items:center;gap:6px}
-.hint i{width:24px;height:38px;border:2px solid var(--mute);border-radius:14px;position:relative}
-.hint i::after{content:"";position:absolute;top:6px;left:50%;width:4px;height:8px;margin-left:-2px;background:var(--gold);border-radius:2px;animation:wheel 1.6s infinite}
-@keyframes wheel{to{transform:translateY(12px);opacity:0}}
-.dust{position:absolute;inset:0;z-index:2;pointer-events:none;width:100%;height:100%}
-.marq{background:var(--gold);color:var(--blk);overflow:hidden;padding:12px 0;transform:rotate(-2deg) scale(1.05);position:relative;z-index:6;box-shadow:0 20px 50px #0008}
-.marq div{display:flex;gap:40px;white-space:nowrap;font:clamp(24px,3.2vw,40px) Lalezar,sans-serif;width:max-content}
+#hero{position:relative;min-height:calc(100svh - var(--hh) - 34px);display:grid;align-items:center;overflow:hidden;perspective:1200px}
+#hero .bg{position:absolute;top:0;bottom:0;left:0;right:34%;background:url(img/hero-real.webp) center 35%/cover;will-change:transform}
+#hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,#07070766 0%,transparent 25%,#07070799 52%,#070707 66%),linear-gradient(0deg,#070707 0%,transparent 28%)}
+#hero .wrap{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:center;padding-block:40px}
+.badge{display:inline-flex;align-items:center;gap:4px;background:#ffffff14;border:1px solid #ffffff26;border-radius:999px;padding:4px 14px;font-size:14px;margin-bottom:14px;backdrop-filter:blur(8px)}
+#hero h1{white-space:nowrap;font-size:clamp(54px,8vw,118px);color:var(--gold);text-shadow:0 8px 40px #000}
+#hero .sub{font-size:clamp(17px,1.9vw,22px);color:#f3eadb;max-width:26em;margin:8px 0 24px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.facts span{background:#0009;border:1px solid var(--line);border-radius:14px;padding:8px 14px;font-size:14px;color:#e8e0cf;backdrop-filter:blur(6px)}
+.facts b{color:var(--gold);font:22px/1 Lalezar,sans-serif;margin-inline-end:6px}
+.float{position:relative;height:100%;min-height:420px;transform-style:preserve-3d}
+.fish3d{position:absolute;width:min(30vw,380px);bottom:4%;left:-2%;pointer-events:none;filter:drop-shadow(0 34px 34px #000c);animation:swim 6s ease-in-out infinite}
+@keyframes swim{50%{transform:translateY(-14px) rotate(-3deg)}}
+.chip{position:absolute;top:6%;left:6%;width:min(300px,80%);background:#0d0d0dd9;border:1px solid #f2b51d66;border-radius:22px;padding:12px;display:flex;gap:12px;align-items:center;box-shadow:0 30px 60px #000a;backdrop-filter:blur(10px);transform:rotateY(14deg) rotateX(6deg);transition:transform .4s;text-decoration:none}
+.chip:hover{transform:none}
+.chip img{width:76px;height:76px;border-radius:14px;object-fit:cover}
+.chip b{display:block;font-size:17px}.chip span{color:var(--gold);font:24px/1.1 Lalezar,sans-serif}.chip small{display:block;font-size:12.5px;color:var(--mute)}
+#intro{position:fixed;inset:0;z-index:95;pointer-events:none;display:flex}
+#intro div{flex:1;background:linear-gradient(90deg,#0b0b0b,#1b1408);display:grid;place-items:center;transition:transform 1s cubic-bezier(.7,0,.2,1) .35s}
+#intro div:first-child{border-left:1px solid #f2b51d55}#intro div:last-child{border-right:1px solid #f2b51d55}
+#intro img{width:min(30vw,220px)}#intro div:last-child img{opacity:.2;transform:scaleX(-1)}
+#intro.open div:first-child{transform:translateX(102%) rotateY(-20deg)}#intro.open div:last-child{transform:translateX(-102%) rotateY(20deg)}
+#intro.gone{display:none}
+@media(max-width:860px){
+ #hero{min-height:auto;align-items:end}#hero .wrap{grid-template-columns:1fr;padding-block:0 30px}
+ #hero .bg{inset:0 0 auto;right:0;height:62vw;max-height:420px;background-position:center 30%}
+ #hero .shade{background:linear-gradient(0deg,#070707 calc(100% - 62vw + 40px),transparent calc(100% - 62vw + 160px))}
+ .float{order:-1;min-height:52vw;max-height:380px}.fish3d{width:40vw;bottom:18%;left:auto;right:-6%}.chip{top:auto;bottom:-4px;left:0;width:72%;transform:none;padding:8px}.chip img{width:56px;height:56px}
+ .facts span{padding:6px 10px;font-size:13px}.facts b{font-size:18px}
+}
+.marq{background:var(--gold);color:var(--blk);overflow:hidden;padding:11px 0;transform:rotate(-1.5deg) scale(1.04);position:relative;z-index:6;box-shadow:0 20px 50px #0008}
+.marq div{display:flex;gap:40px;white-space:nowrap;font:clamp(22px,3vw,38px) Lalezar,sans-serif;width:max-content;animation:mq 30s linear infinite}
 .marq span::after{content:"✦";margin-inline-start:40px;font-size:.6em;vertical-align:middle}
-@media(max-width:860px){#hero{height:150vh}.fish3d{width:62vw;top:12%}}
+@keyframes mq{to{transform:translateX(50%)}}
 </style>
+<div id="intro" aria-hidden="true"><div><img src="img/logo-t.webp" alt=""></div><div><img src="img/logo-t.webp" alt=""></div></div>
 <section id="hero">
-  <div class="stage">
-    <div class="bg" id="hbg"></div><div class="shade"></div><canvas class="dust" id="dust"></canvas>
-    <div class="copy" id="hcopy"><h1>بيت الأسماك</h1><p>البيت بيتك.. والبحر على ترابيزتك. صواني مأكولات بحرية ومشويات في قلب طنطا.</p>
-      <div class="acts"><a class="btn gold" href="#menu">شوف المنيو</a><a class="btn" href="#visit">احجز ترابيزة</a></div></div>
-    <img class="fish3d" id="fish" src="img/fish.webp" alt="">
-    <div class="door r" id="dr"><img src="img/logo-t.webp" alt=""></div><div class="door l" id="dl"><img src="img/logo-t.webp" alt=""></div>
-    <div class="hint" id="hint"><i></i>انزل وادخل</div>
+  <div class="bg" id="hbg" role="img" aria-label="فريق بيت الأسماك جوه المطعم شايلين صينية جمبري"></div><div class="shade"></div>
+  <div class="wrap">
+    <div id="hcopy">
+      <span class="badge status"><span class="dot"></span><span class="stxt"></span></span>
+      <h1>بيت الأسماك</h1>
+      <p class="sub">البيت بيتك.. والبحر على ترابيزتك. سمك طازة بالوزن، صواني لمّة، وجمبري بكل الأشكال في قلب طنطا.</p>
+      <div class="acts"><a class="btn gold" href="#menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>اطلب من المنيو</a><a class="btn" href="#visit">احجز ترابيزة</a></div>
+      <div class="facts"><span><b>٩٦</b>صنف</span><span><b>١٨</b>نوع سمك</span><span><b>١١</b>صينية لمّة</span><span>صالة وتيك أواي ودليفري</span></div>
+    </div>
+    <div class="float">
+      <img class="fish3d" id="fish" src="img/fish.webp" alt="">
+      <a class="chip" id="chip" href="#menu"><img src="img/r-shrimp-pan.webp" alt=""><div><small>الأكثر طلبًا</small><b>صينية العميد</b><span>١٬٣٠٠ ج.م</span></div></a>
+    </div>
   </div>
 </section>
 <div class="marq" aria-hidden="true"><div id="mq"></div></div>
@@ -116,135 +142,128 @@ header .btn{min-height:42px;padding:0 18px;font-size:15px}
 <style>
 .ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
 .ab h2 span{display:block;color:var(--gold)}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
-.stats div{background:linear-gradient(145deg,#1d1a12,#0d0d0d);border:1px solid var(--line);border-radius:18px;padding:16px}
-.stats b{display:block;font:clamp(34px,4vw,50px)/1 Lalezar,sans-serif;color:var(--gold)}
-.stats span{color:var(--mute);font-size:14px}
-.deck{position:relative;height:clamp(360px,46vw,560px);perspective:1400px}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:24px}
+.ways div{background:linear-gradient(145deg,#1d1a12,#0d0d0d);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.ways b{display:block;color:var(--gold);font-size:16px}.ways span{font-size:13px;color:var(--mute);line-height:1.5}
+.deck{position:relative;height:clamp(340px,44vw,540px);perspective:1400px}
 .deck img{position:absolute;width:56%;aspect-ratio:3/4;object-fit:cover;border-radius:22px;box-shadow:0 30px 70px #000b;border:3px solid #f2b51d55;left:22%;top:4%}
-@media(max-width:860px){.ab{grid-template-columns:1fr;gap:28px}.deck{order:-1;height:340px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.ab{grid-template-columns:1fr;gap:24px}.deck{order:-1;height:320px}.ways{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="sec" style="background:radial-gradient(circle at 85% 20%,#f2b51d1f,transparent 40%)"><div class="wrap ab">
   <div>
-    <h2 class="rv">مش مجرد مطعم سمك<span>ده بيت.. وفسفور على كيفك</span></h2>
-    <p class="lead rv">سمك طازة تختاره بنفسك ويتطبخ زي ما تحب: مشوي على الفحم، سنجاري، مقلي، أو زيت وليمون. صواني لمّة للعيلة، شوربة حمراء، أرز صيادية، وطواجن سي فود.</p>
-    <div class="stats"><div class="rv"><b data-n="96">96</b><span>صنف</span></div><div class="rv"><b data-n="18">18</b><span>نوع سمك</span></div><div class="rv"><b data-n="11">11</b><span>صينية</span></div><div class="rv"><b data-n="12">12</b><span>ساعة يوميًا</span></div></div>
+    <h2 class="rv">اختار سمكتك<span>وإحنا نطبخها على كيفك</span></h2>
+    <p class="lead rv">١٨ نوع سمك طازة بالوزن، من البلطي والبوري للدنيس والهامور والسلمون. تختار وتقول لنا تتطبخ إزاي.</p>
+    <div class="ways">
+      <div class="rv"><b>مشوي</b><span>على الفحم بخلطة البيت</span></div><div class="rv"><b>سنجاري</b><span>في الفرن بالخضار</span></div><div class="rv"><b>مقلي</b><span>مقرمش من بره</span></div>
+      <div class="rv"><b>زيت وليمون</b><span>خفيف وطعمه صافي</span></div><div class="rv"><b>رده</b><span>بوري على الطريقة الإسكندراني</span></div><div class="rv"><b>صينية بطاطس</b><span>كريمة أو زيت وليمون</span></div>
+    </div>
   </div>
   <div class="deck" id="deck">
     <img src="img/r-tray-guest.webp" alt="صينية سمك مشوي وجمبري مع شوربة حمراء">
     <img src="img/r-tray-chef.webp" alt="شيف المطعم شايلة صينية مأكولات بحرية">
-    <img src="img/r-tray-waiters.webp" alt="فريق المطعم شايلين صينية جمبري">
+    <img src="img/r-grill-tray.webp" alt="صينية سمك مشوي سنجاري">
   </div>
 </div></section>
 
 <style>
 #journey{height:300vh;background:var(--deep)}
-.jpin{position:sticky;top:70px;height:calc(100vh - 70px);overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:22px}
-.jpin h2{color:#fff}.jpin .wrap p{margin:0;color:#9fc0da}
+.jpin{position:sticky;top:var(--hh);height:calc(100vh - var(--hh));overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:20px}
+.jpin .wrap p{margin:0;color:#9fc0da;font-size:14px}
 .track{display:flex;gap:3vw;padding-inline:6vw}
-.pane{flex:none;width:min(70vw,860px);height:min(56vh,500px);border-radius:28px;overflow:hidden;position:relative;box-shadow:0 40px 90px #0009}
+.pane{flex:none;width:min(66vw,820px);height:min(54vh,480px);border-radius:28px;overflow:hidden;position:relative;box-shadow:0 40px 90px #0009}
 .pane img{width:100%;height:100%;object-fit:cover}
-.pane .cap{position:absolute;inset:auto 0 0;padding:22px 26px;background:linear-gradient(0deg,#000d,transparent);display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
-.pane h3{font-size:clamp(28px,3.8vw,50px)}
-.pane .cap p{margin:0;color:#e9e2d4;font-size:15px;max-width:26em}
-.tag{background:var(--orange);color:#fff;font:700 16px "IBM Plex Sans Arabic";padding:7px 16px;border-radius:999px;white-space:nowrap;text-decoration:none}
-@media(max-width:860px){#journey{height:auto;padding:56px 0}.jpin{position:static;height:auto}
- .track{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}.pane{width:80vw;height:56vw;min-height:240px;scroll-snap-align:center}}
+.pane .cap{position:absolute;inset:auto 0 0;padding:22px 24px;background:linear-gradient(0deg,#000d,transparent);display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.pane h3{font:clamp(26px,3.4vw,44px)/1.1 Lalezar,sans-serif}.pane .cap p{margin:0;color:#e9e2d4;font-size:15px}
+.tag{background:var(--orange);color:#fff;font:700 15px "IBM Plex Sans Arabic";padding:6px 14px;border-radius:999px;white-space:nowrap;text-decoration:none;border:0;cursor:pointer}
+@media(max-width:860px){#journey{height:auto;padding:50px 0}.jpin{position:static;height:auto}
+ .track{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}.pane{width:78vw;height:58vw;min-height:230px;scroll-snap-align:center}}
 </style>
-<section id="journey" aria-label="رحلة الطبق"><div class="jpin">
+<section id="journey" aria-label="أطباق مختارة"><div class="jpin">
   <div class="wrap"><h2>من البحر.. للفحم.. لترابيزتك</h2><p>صور توضيحية معمولة بالذكاء الاصطناعي</p></div>
   <div class="track" id="track">
-    <article class="pane"><img src="img/g-grill.webp" alt="سمكة دنيس على الفحم"><div class="cap"><div><h3>مشوي على الفحم</h3><p>18 نوع سمك تختار منهم بالوزن.</p></div><span class="tag">بالوزن</span></div></article>
-    <article class="pane"><img src="img/g-tagine.webp" alt="طاجن سي فود في فخار"><div class="cap"><div><h3>طاجن بيت الأسماك</h3><p>جمبري وسبيط وبلح بحر وفيليه وكابوريا.</p></div><span class="tag">400 ج.م</span></div></article>
-    <article class="pane"><img src="img/g-shrimp.webp" alt="جمبري مشوي"><div class="cap"><div><h3>جمبري ديناميت</h3><p>ومشوي خلطة، وبتر فلاي، ومقلي.</p></div><span class="tag">250 ج.م</span></div></article>
-    <article class="pane"><img src="img/g-soup.webp" alt="شوربة سي فود"><div class="cap"><div><h3>شوربة العريس</h3><p>جمبري وسبيط وبطارخ وكابوريا وبلح.</p></div><span class="tag">290 ج.م</span></div></article>
-    <article class="pane"><img src="img/g-feast.webp" alt="صينية مأكولات بحرية"><div class="cap"><div><h3>واللمّة الكبيرة</h3><p>صواني من 900 لـ 4900 ج.م.</p></div><a class="tag" href="#menu">شوف الصواني</a></div></article>
+    <article class="pane"><img src="img/g-grill.webp" alt="سمكة دنيس على الفحم"><div class="cap"><div><h3>مشوي على الفحم</h3><p>١٨ نوع سمك بالوزن</p></div><a class="tag" href="#menu" data-go="الأسماك">شوف الأسماك</a></div></article>
+    <article class="pane"><img src="img/g-tagine.webp" alt="طاجن سي فود في فخار"><div class="cap"><div><h3>طاجن بيت الأسماك</h3><p>جمبري وسبيط وبلح بحر وكابوريا</p></div><button class="tag" type="button" data-add="طاجن بيت الأسماك">أضف ٤٠٠ ج.م</button></div></article>
+    <article class="pane"><img src="img/g-shrimp.webp" alt="جمبري مشوي"><div class="cap"><div><h3>جمبري ديناميت</h3><p>حراق ومقرمش</p></div><button class="tag" type="button" data-add="جمبري ديناميت">أضف ٢٥٠ ج.م</button></div></article>
+    <article class="pane"><img src="img/g-soup.webp" alt="شوربة سي فود"><div class="cap"><div><h3>شوربة العريس</h3><p>جمبري وسبيط وبطارخ وكابوريا</p></div><button class="tag" type="button" data-add="شوربة العريس">أضف ٢٩٠ ج.م</button></div></article>
+    <article class="pane"><img src="img/g-feast.webp" alt="صينية مأكولات بحرية"><div class="cap"><div><h3>واللمّة الكبيرة</h3><p>صواني من ٩٠٠ لـ ٤٬٩٠٠ ج.م</p></div><a class="tag" href="#menu" data-go="الصواني">شوف الصواني</a></div></article>
   </div>
 </div></section>
 
 <style>
-.hhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:30px}
+.hhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:26px}
 .hhead h2{color:var(--gold)}
 .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
 .tray{position:relative;border-radius:24px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .35s,border-color .35s}
 .tray:hover{border-color:#f2b51d88;transform:translateY(-4px)}
 .tray .ph{position:relative;aspect-ratio:4/3;overflow:hidden}
 .tray .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.tray:hover .ph img{transform:scale(1.06)}
-.tray .pr{position:absolute;top:12px;left:12px;background:var(--gold);color:var(--blk);border-radius:14px;padding:4px 12px 2px;text-align:center;box-shadow:0 8px 20px #0008}
-.tray .pr b{display:block;font:26px/1 Lalezar,sans-serif}.tray .pr small{font-size:11px;font-weight:700}
-.tray .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
-.tray h3{font-size:25px;color:#fff}
+.tray .bd{padding:14px 16px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tray h3{font-size:19px}
 .tray ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:5px}
 .tray li{font-size:12.5px;background:#ffffff0d;border:1px solid #ffffff17;border-radius:999px;padding:1px 9px;color:#ddd}
-.tray .more{font-size:13px;color:var(--gold);background:none;border:0;padding:0;cursor:pointer;font-family:inherit;align-self:start;min-height:28px}
-@media(max-width:600px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tray h3{font-size:19px}.tray .pr b{font-size:20px}.tray .bd{padding:10px 10px 12px}.tray li{font-size:11.5px}}
+.more{font-size:13px;color:var(--gold);background:none;border:0;padding:0;cursor:pointer;font-family:inherit;align-self:start;min-height:26px}
+.foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:10px;border-top:1px dashed #ffffff22}
+.price{font:26px/1 Lalezar,sans-serif;color:var(--gold);white-space:nowrap}.price small{font:700 12px "IBM Plex Sans Arabic";color:#e9d9a8;margin-inline-start:3px}
+.wt{font:700 13px "IBM Plex Sans Arabic";color:var(--blk);background:var(--orange);border-radius:999px;padding:3px 12px}
+.add{min-width:44px;height:44px;border-radius:999px;border:0;background:var(--gold);color:var(--blk);font:700 24px/1 "IBM Plex Sans Arabic";cursor:pointer;display:grid;place-items:center;transition:transform .2s}
+.add:active{transform:scale(.9)}
+.step{display:flex;align-items:center;gap:2px;background:var(--gold);border-radius:999px;padding:3px}
+.step button{width:38px;height:38px;border-radius:50%;border:0;background:#0000;color:var(--blk);font:700 22px/1 "IBM Plex Sans Arabic";cursor:pointer}
+.step b{min-width:22px;text-align:center;color:var(--blk);font-size:16px}
+@media(max-width:600px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tray h3{font-size:15.5px}.tray .bd{padding:10px}.tray li{font-size:11.5px}.price{font-size:20px}.add{min-width:38px;height:38px;font-size:21px}.step button{width:30px;height:30px}}
 </style>
 <section class="sec" style="background:linear-gradient(180deg,#140e02,var(--blk) 40%)"><div class="wrap">
-  <div class="hhead"><div><h2 class="rv">الأكثر طلبًا</h2><p class="lead rv" style="margin:0">صواني اللمّة اللي بتتطلب كل يوم.</p></div><a class="btn gold" href="#menu">المنيو كامل (96 صنف)</a></div>
+  <div class="hhead"><div><h2 class="rv">الأكثر طلبًا</h2><p class="lead rv" style="margin:0">دوس + وضيف للطلب على طول.</p></div><a class="btn gold" href="#menu">المنيو كامل (٩٦ صنف)</a></div>
   <div class="tgrid" id="homeTrays"></div>
-  <p class="note" style="margin-top:14px">الصور للتوضيح، والأسعار بالجنيه المصري من آخر تحديث للمنيو (أكتوبر 2026).</p>
+  <p class="note" style="margin-top:14px">الصور للتوضيح، والأسعار بالجنيه المصري من آخر تحديث للمنيو (أكتوبر ٢٠٢٦).</p>
 </div></section>
-
-<style>
-.cta{background:var(--orange);color:var(--blk);border-radius:30px;padding:clamp(26px,5vw,56px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:26px;align-items:center;overflow:hidden}
-.cta h2{font-size:clamp(32px,4.6vw,58px)}.cta p{margin:8px 0 18px;color:#3b1d05}
-.cta .btn{background:var(--blk);color:var(--gold);border-color:var(--blk)}
-.cta .posters{display:grid;grid-template-columns:1fr 1fr;gap:12px;perspective:900px}
-.cta .posters img{border-radius:16px;box-shadow:0 20px 40px #6b2a0080}
-.cta .posters img:first-child{transform:rotateY(14deg) rotateZ(-3deg)}.cta .posters img:last-child{transform:rotateY(-14deg) rotateZ(3deg) translateY(16px)}
-@media(max-width:760px){.cta{grid-template-columns:1fr}}
-</style>
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="cta rv">
-  <div><h2>عروض وصواني بأسعار خاصة</h2><p>عروض بيت الأسماك في فروعه، وصور حقيقية من جوه المطعم.</p><a class="btn" href="#offers">شوف العروض والصور</a></div>
-  <div class="posters"><img src="img/o-habayeb.webp" alt="عرض صينية الحبايب"><img src="img/o-family.webp" alt="عرض صينية فسفور العيلة"></div>
-</div></div></section>
 </main>
 
 <!-- ================= MENU ================= -->
 <main data-view="menu">
 <style>
-.phead{position:relative;padding:clamp(56px,8vw,96px) 0 clamp(30px,4vw,44px);background:linear-gradient(0deg,var(--sea) 5%,#0b3556aa 60%,#0b355640),var(--bgi) center/cover;overflow:hidden}
-.phead h1{font-size:clamp(48px,8vw,100px);color:#fff}
-.phead p{margin:6px 0 0;color:#d5e3ee;max-width:34em}
-#menuPage{background:var(--sea);padding-bottom:70px;min-height:60vh}
-.mbar{position:sticky;top:70px;z-index:40;background:#0b3556f2;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff1a;padding:12px 0}
-.mbar .wrap{display:flex;flex-direction:column;gap:10px}
+.phead{position:relative;padding:clamp(44px,7vw,86px) 0 clamp(26px,4vw,40px);background:linear-gradient(0deg,var(--pb,var(--sea)) 5%,#00000088 60%,#00000044),var(--bgi) center/cover;overflow:hidden}
+.phead h1{font-size:clamp(44px,7vw,92px);color:#fff}
+.phead p{margin:4px 0 0;color:#e4ecf2;max-width:34em}
+#menuPage{background:var(--sea);padding-bottom:110px;min-height:60vh}
+.mbar{position:sticky;top:var(--hh);z-index:40;background:#0b3556f2;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff1a;padding:10px 0}
+.mbar .wrap{display:flex;flex-direction:column;gap:8px}
 .search{position:relative}
-.search input{width:100%;min-height:50px;padding:0 48px 0 18px;font:16px "IBM Plex Sans Arabic";border-radius:999px;border:2px solid #ffffff30;background:#ffffff12;color:#fff}
+.search input{width:100%;min-height:48px;padding:0 46px 0 18px;font:16px "IBM Plex Sans Arabic";border-radius:999px;border:2px solid #ffffff30;background:#ffffff12;color:#fff}
 .search input::placeholder{color:#9fb8cc}
 .search svg{position:absolute;right:16px;top:50%;width:20px;transform:translateY(-50%);color:#9fb8cc}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
-.chips button{flex:none;min-height:42px;padding:0 16px;border-radius:999px;font:500 15px "IBM Plex Sans Arabic";background:#ffffff10;color:#fff;border:1px solid #ffffff26;cursor:pointer}
-.chips button span{opacity:.6;font-size:12px;margin-inline-start:4px}
+.chips button{flex:none;display:flex;align-items:center;gap:6px;min-height:42px;padding:0 14px 0 16px;border-radius:999px;font:500 15px "IBM Plex Sans Arabic";background:#ffffff10;color:#fff;border:1px solid #ffffff26;cursor:pointer;transition:background .25s}
+.chips svg{width:19px;height:19px;flex:none}
 .chips button[aria-selected=true]{background:var(--gold);color:var(--blk);border-color:var(--gold)}
-.chips button[aria-selected=true] span{opacity:.8}
-.mtitle{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:28px 0 16px}
-.mtitle h2{font-size:clamp(30px,4vw,44px)}.mtitle span{color:#9fbcd3;font-size:14px}
-/* menu item card */
+.cban{position:relative;height:clamp(120px,18vw,200px);border-radius:24px;overflow:hidden;margin:22px 0 16px;display:flex;align-items:end}
+.cban img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cban::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,#06213af0 10%,#06213a55 70%)}
+.cban div{position:relative;z-index:1;padding:18px 22px;display:flex;align-items:center;gap:14px}
+.cban .ic{width:54px;height:54px;border-radius:16px;background:var(--gold);color:var(--blk);display:grid;place-items:center}.cban .ic svg{width:32px;height:32px}
+.cban h2{font-size:clamp(30px,4vw,46px)}.cban span{color:#bcd3e6;font-size:14px}
 .items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
-.mi{position:relative;background:linear-gradient(160deg,#0f3f66,#082a47);border:1px solid #ffffff1c;border-radius:20px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:6px;overflow:hidden;animation:pop .35s both;transition:border-color .3s,transform .3s}
-.mi:hover{border-color:#f2b51d77;transform:translateY(-3px)}
-.mi::after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:radial-gradient(#f2b51d22,transparent 70%);left:-40px;top:-40px}
+.mi{position:relative;background:linear-gradient(160deg,#0f3f66,#082a47);border:1px solid #ffffff1c;border-radius:20px;padding:14px 16px 12px;display:flex;flex-direction:column;gap:5px;overflow:hidden;animation:pop .35s both;transition:border-color .3s}
+.mi:hover{border-color:#f2b51d77}
+.mi.in{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
 @keyframes pop{from{opacity:0;transform:translateY(10px)}}
-.mi h3{font:700 17.5px/1.45 "IBM Plex Sans Arabic";margin:0}
+.mi .ic{position:absolute;top:12px;left:12px;width:30px;height:30px;color:#ffffff30}
+.mi h3{font-size:17px;padding-left:30px}
 .mi p{margin:0;color:#a9c2d6;font-size:13.5px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.mi .row{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px dashed #ffffff22}
-.mi .price{font:26px/1 Lalezar,sans-serif;color:var(--gold)}.mi .price small{font:700 12px "IBM Plex Sans Arabic";color:#e9d9a8;margin-inline-start:3px}
-.mi .w{font:700 13px "IBM Plex Sans Arabic";color:var(--blk);background:var(--orange);border-radius:999px;padding:3px 12px}
-.mi .cat{font-size:12px;color:#9fbcd3}
+.mi .cat{font-size:12px;color:var(--orange)}
+.mi .foot{border-top-color:#ffffff22;padding-top:8px}
 .empty{color:#bcd3e6;padding:20px 0}
-@media(max-width:600px){.items{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mi{padding:12px 12px 10px;border-radius:16px}.mi h3{font-size:15px}.mi p{font-size:12.5px}.mi .price{font-size:21px}.mbar{top:70px}}
+@media(max-width:600px){.items{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mi{padding:11px 11px 9px;border-radius:16px}.mi h3{font-size:14.5px;padding-left:0}.mi .ic{display:none}.mi p{font-size:12.5px}.cban{margin:16px 0 12px;border-radius:18px}.cban .ic{width:44px;height:44px}}
 </style>
-<div class="phead" style="--bgi:url(img/g-feast.webp)"><div class="wrap"><h1>المنيو</h1><p>96 صنف في 10 أقسام بالأسعار. السمك والقشريات بالوزن وبسعر السوق.</p></div></div>
+<div class="phead" style="--bgi:url(img/g-feast.webp)"><div class="wrap"><h1>المنيو واطلب</h1><p>٩٦ صنف في ١٠ أقسام. دوس + على أي صنف يتضاف لطلبك، والإجمالي بيتحسب تحت.</p></div></div>
 <section id="menuPage">
   <div class="mbar"><div class="wrap">
-    <label class="search"><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">دوّر في المنيو</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="دوّر: جمبري، طاجن، ملوخية.." autocomplete="off"></label>
+    <label class="search"><span class="sr">دوّر في المنيو</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="دوّر: جمبري، طاجن، ملوخية.." autocomplete="off"></label>
     <div class="chips" id="chips" role="tablist" aria-label="أقسام المنيو"></div>
   </div></div>
   <div class="wrap">
-    <div class="mtitle"><h2 id="mt"></h2><span id="mc"></span></div>
     <div id="mbody"></div>
-    <p class="note" style="color:#8fb0c9;margin-top:22px">الأسعار بالجنيه المصري من آخر تحديث للمنيو (أكتوبر 2026) وممكن تتغير، وممكن تكون غير شاملة الضريبة. صور الصواني للتوضيح. اسأل على سعر السمك النهارده: <a href="tel:01024267305" dir="ltr">0102 426 7305</a></p>
+    <p class="note" style="color:#8fb0c9;margin-top:22px">الأسعار بالجنيه المصري من آخر تحديث للمنيو (أكتوبر ٢٠٢٦) وممكن تتغير، وممكن تكون غير شاملة الضريبة. السمك والقشريات بالوزن وبسعر السوق. صور الصواني والأقسام للتوضيح.</p>
   </div>
 </section>
 </main>
@@ -252,68 +271,75 @@ header .btn{min-height:42px;padding:0 18px;font-size:15px}
 <!-- ================= OFFERS + GALLERY ================= -->
 <main data-view="offers">
 <style>
-#offersSec{background:var(--orange);color:var(--blk)}
-.og{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;perspective:1300px}
-.of{background:var(--blk);color:#fff;border-radius:22px;overflow:hidden;box-shadow:0 26px 50px #6b2a0066;transition:transform .4s}
-.of img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.of div{padding:14px 18px 18px}.of h3{font-size:26px;color:var(--gold)}.of p{margin:4px 0 0;color:var(--mute);font-size:14px;line-height:1.65}
-.of .when{display:inline-block;margin-top:8px;font-size:12.5px;background:#ffffff14;border-radius:999px;padding:2px 10px;color:#ffd9b8}
-.mas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:12px;margin-top:30px}
+#valueSec{background:var(--orange);color:var(--blk)}
+.vrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.vcard{background:var(--blk);color:#fff;border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:6px;box-shadow:0 20px 40px #6b2a0055}
+.vcard .big{font:44px/1 Lalezar,sans-serif;color:var(--gold)}.vcard .big small{font:700 14px "IBM Plex Sans Arabic";color:var(--mute)}
+.vcard p{margin:0;color:var(--mute);font-size:14px}
+.vcard .foot{border-top-color:#ffffff22}
+.og{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;perspective:1300px;margin-top:22px}
+.of{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .4s}
+.of img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:saturate(.9)}
+.of div{padding:12px 16px 16px}.of h3{color:var(--gold)}.of p{margin:2px 0 0;color:var(--mute);font-size:13.5px;line-height:1.6}
+.mas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:12px;margin-top:26px}
 .mas button{padding:0;border:0;border-radius:18px;overflow:hidden;cursor:zoom-in;background:#111}
 .mas button:nth-child(1),.mas button:nth-child(4){grid-row:span 2}
 .mas img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.mas button:hover img{transform:scale(1.06)}
 #lb{position:fixed;inset:0;z-index:90;background:#000e;display:none;place-items:center;padding:20px}
 #lb.on{display:grid}#lb img{max-height:86vh;border-radius:14px}
 #lbx{position:absolute;top:16px;left:16px;width:48px;height:48px;border-radius:50%;border:0;background:var(--gold);font:700 26px sans-serif;cursor:pointer}
-@media(max-width:760px){.og{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.of div{padding:10px 12px 12px}.of h3{font-size:19px}.of p{font-size:12.5px}
- .mas{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:160px;gap:8px}}
+@media(max-width:760px){.vrow{grid-template-columns:1fr;gap:10px}.vcard{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 12px;padding:14px}.vcard .big{font-size:32px}.vcard .foot{width:100%}
+ .og{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.of div{padding:8px}.of h3{font-size:13px}.of p{display:none}
+ .mas{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;gap:8px}}
 </style>
-<div class="phead" style="--bgi:url(img/r-tray-waiters.webp);background-position:center 30%"><div class="wrap"><h1>العروض والصور</h1><p>عروض بيت الأسماك وصور حقيقية من المطعم وصواني الضيوف.</p></div></div>
-<section class="sec" id="offersSec"><div class="wrap">
-  <h2 style="margin-bottom:8px">العروض</h2>
-  <p class="lead" style="color:#3b1d05;margin:0 0 26px">العروض بتتغير حسب الفرع والموسم. اسأل على عرض النهارده قبل ما تطلب.</p>
+<div class="phead" style="--bgi:url(img/r-tray-waiters.webp);--pb:var(--orange);background-position:center 30%"><div class="wrap"><h1>العروض والصور</h1><p>أوفر الصواني للعيلة، وعروض المطعم، وصور حقيقية من جوه.</p></div></div>
+<section class="sec" id="valueSec" style="padding-top:30px"><div class="wrap">
+  <h2>أوفر صواني للّمة</h2>
+  <p class="lead" style="color:#3b1d05;margin:4px 0 0">محسوبة من أسعار المنيو الحالية: أقل سعر صينية، وأكبر صينية بجمبري، وأكبر لمّة.</p>
+  <div class="vrow" id="vrow"></div>
+  <h2 style="margin-top:56px;font-size:clamp(28px,4vw,44px)">عروض سابقة من بيت الأسماك</h2>
+  <p class="lead" style="color:#3b1d05;margin:4px 0 0">العروض بتتغير حسب الفرع والموسم. اتصل واسأل على عرض النهارده: <a href="tel:01024267305" dir="ltr" style="font-weight:700">0102 426 7305</a></p>
   <div class="og">
-    <article class="of"><img src="img/o-habayeb.webp" alt="بوستر عرض صينية الحبايب بـ 650 جنيه"><div><h3>صينية الحبايب: 650 ج.م</h3><p>2 بلطي سنجاري، بلطي مقلي، 4 فيليه، 6 جمبري بتر فلاي، أرز صيادية، 3 شوربة. سعرها في المنيو الحالي 900 ج.م.</p><span class="when">كان في فرع طنطا، شهر أبريل</span></div></article>
-    <article class="of"><img src="img/o-family.webp" alt="بوستر عرض صينية فسفور العيلة بـ 2750 جنيه"><div><h3>فسفور العيلة: 2750 ج.م</h3><p>جمبري بكل الأشكال، فيليه كريسبي، كابوريا، كاليماري، بلح بحر، طاجن، أرز و5 شوربة.</p><span class="when">كان في فرع دمنهور</span></div></article>
-    <article class="of"><img src="img/o-mansoura.webp" alt="إعلان فرع بيت الأسماك في المنصورة"><div><h3>وصلنا المنصورة</h3><p>بيت الأسماك في طنطا ودمنهور والمنصورة. نفس الطعم ونفس اللمّة.</p><span class="when">فروع</span></div></article>
+    <article class="of"><img src="img/o-habayeb.webp" alt="بوستر عرض صينية الحبايب بـ ٦٥٠ جنيه"><div><h3>الحبايب بـ ٦٥٠</h3><p>كان في فرع طنطا شهر أبريل. سعرها في المنيو الحالي ٩٠٠ ج.م.</p></div></article>
+    <article class="of"><img src="img/o-family.webp" alt="بوستر عرض صينية فسفور العيلة بـ ٢٧٥٠ جنيه"><div><h3>فسفور العيلة ٢٬٧٥٠</h3><p>كان في فرع دمنهور.</p></div></article>
+    <article class="of"><img src="img/o-mansoura.webp" alt="إعلان فرع بيت الأسماك في المنصورة"><div><h3>فرع المنصورة</h3><p>بيت الأسماك في طنطا ودمنهور والمنصورة.</p></div></article>
   </div>
-  <p style="margin-top:26px;font-weight:700"><a class="btn" style="background:var(--blk);color:var(--gold);border-color:var(--blk)" href="tel:01024267305">اسأل على عرض النهارده</a></p>
 </div></section>
 <section class="sec"><div class="wrap">
   <h2 style="color:var(--gold)">من جوه بيت الأسماك</h2>
-  <p class="lead" style="margin:6px 0 0">دوس على أي صورة تكبرها.</p>
+  <p class="lead" style="margin:6px 0 0">صور حقيقية من المطعم. دوس على أي صورة تكبرها.</p>
   <div class="mas" id="mas"></div>
 </div></section>
 <div id="lb" role="dialog" aria-modal="true" aria-label="الصورة مكبرة"><button type="button" id="lbx" aria-label="اقفل">×</button><img id="lbi" alt=""></div>
 </main>
 
-<!-- ================= VISIT: booking + hours + place ================= -->
+<!-- ================= VISIT ================= -->
 <main data-view="visit">
 <style>
-.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:-40px;position:relative;z-index:2}
-.vc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
-.vc h3{font-size:26px;color:var(--gold);margin-bottom:8px}.vc p{margin:0;color:var(--mute);font-size:15px}
-.hours{width:100%;border-collapse:collapse;font-size:15px}.hours td{padding:5px 0;border-bottom:1px solid #ffffff10}.hours td:last-child{text-align:left;color:var(--mute)}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:-36px;position:relative;z-index:2}
+.vc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px}
+.vc h3{font:26px/1.1 Lalezar,sans-serif;color:var(--gold);margin-bottom:8px}.vc p{margin:0;color:var(--mute);font-size:15px}
+.hours{width:100%;border-collapse:collapse;font-size:14.5px}.hours td{padding:4px 0;border-bottom:1px solid #ffffff10}.hours td:last-child{text-align:left;color:var(--mute)}
 .hours tr.today td{color:var(--gold);font-weight:700}
-#bookSec{background:var(--gold);color:var(--blk);margin-top:56px}
+#bookSec{background:var(--gold);color:var(--blk);margin-top:50px}
 .bk{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start}
-.phone{font:clamp(38px,5vw,58px) Lalezar,sans-serif;text-decoration:none;display:block;margin-top:14px}
-form{background:var(--blk);color:#fff;border-radius:26px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;box-shadow:0 30px 70px #6b4c0055}
-form label{display:grid;gap:5px;font-weight:500;font-size:14px;color:var(--mute)}
+.phone{font:clamp(36px,5vw,56px) Lalezar,sans-serif;text-decoration:none;display:block;margin-top:12px}
+form{background:var(--blk);color:#fff;border-radius:26px;padding:clamp(16px,3vw,30px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;box-shadow:0 30px 70px #6b4c0055}
+form label{display:grid;gap:4px;font-weight:500;font-size:14px;color:var(--mute)}
 form .full{grid-column:1/-1}
-form input,form select,form textarea{min-height:50px;padding:8px 14px;font:16px "IBM Plex Sans Arabic";border-radius:14px;border:1px solid #ffffff2a;background:#ffffff0d;color:#fff;width:100%}
-form select option{color:#000}form textarea{min-height:84px;resize:vertical}
+form input,form select,form textarea{min-height:48px;padding:8px 14px;font:16px "IBM Plex Sans Arabic";border-radius:14px;border:1px solid #ffffff2a;background:#ffffff0d;color:#fff;width:100%}
+form select option{color:#000}form textarea{min-height:80px;resize:vertical}
 .err{grid-column:1/-1;margin:0;color:#ff9b6b;min-height:1em;font-size:14px}
-.out{grid-column:1/-1;display:none;background:#ffffff0d;border:1px solid #f2b51d55;border-radius:16px;padding:16px}
+.out{grid-column:1/-1;display:none;background:#ffffff0d;border:1px solid #f2b51d55;border-radius:16px;padding:14px}
 .out.on{display:block}.out pre{white-space:pre-wrap;font:15px/1.8 "IBM Plex Sans Arabic";margin:0 0 12px}
-.out .acts{display:flex;gap:10px;flex-wrap:wrap}
-@media(max-width:860px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.vgrid .vc:first-child{grid-column:1/-1}.vc{padding:14px}.vc h3{font-size:21px}.bk{grid-template-columns:1fr;gap:20px}form{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.out .acts{gap:8px}
+@media(max-width:860px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.vgrid .vc:first-child{grid-column:1/-1}.vc{padding:14px}.vc h3{font-size:22px}.bk{grid-template-columns:1fr;gap:18px}form{gap:10px}}
 </style>
-<div class="phead" style="--bgi:url(img/g-interior.webp)"><div class="wrap" style="padding-bottom:40px"><h1>الحجز والمكان</h1><p>المواعيد، العنوان، والحجز في مكان واحد.</p></div></div>
+<div class="phead" style="--bgi:url(img/hero-real.webp);--pb:var(--blk)"><div class="wrap" style="padding-bottom:36px"><h1>الحجز والمكان</h1><p>المواعيد، العنوان، والحجز في مكان واحد.</p></div></div>
 <div class="wrap vgrid">
-  <div class="vc"><h3>المواعيد</h3><p id="st2" style="margin-bottom:6px;font-weight:700;color:#fff"></p><table class="hours" id="hours"></table></div>
-  <div class="vc"><h3>العنوان</h3><p>الاستاد، أمام شارع 306، طنطا، الغربية</p><p style="margin-top:12px"><a class="btn gold" style="min-height:44px;padding:0 16px;font-size:14px" href="https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%A7%D8%B3%D9%85%D8%A7%D9%83+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF+%D8%B7%D9%86%D8%B7%D8%A7">افتح الخريطة</a></p></div>
-  <div class="vc"><h3>اطلب</h3><p><a href="tel:01024267305" dir="ltr" style="font-weight:700;color:#fff">0102 426 7305</a></p><p style="margin-top:8px">صالة، تيك أواي، ودليفري. كيس حراري وسط 390 وكبير 590 ج.م.</p></div>
+  <div class="vc"><h3>المواعيد</h3><p class="status" style="margin-bottom:6px;font-weight:700;color:#fff"><span class="dot"></span><span class="stxt"></span></p><table class="hours" id="hours"></table></div>
+  <div class="vc"><h3>العنوان</h3><p>الاستاد، أمام شارع ٣٠٦، طنطا، الغربية</p><p style="margin-top:12px"><a class="btn gold" style="min-height:44px;padding:0 16px;font-size:14px" href="https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%A7%D8%B3%D9%85%D8%A7%D9%83+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF+%D8%B7%D9%86%D8%B7%D8%A7">افتح الخريطة</a></p></div>
+  <div class="vc"><h3>اطلب</h3><p><a href="tel:01024267305" dir="ltr" style="font-weight:700;color:#fff">0102 426 7305</a></p><p style="margin-top:8px">صالة وتيك أواي ودليفري. أو جهّز طلبك من <a href="#menu" style="color:var(--gold)">المنيو</a>.</p></div>
 </div>
 <section class="sec" id="bookSec"><div class="wrap bk">
   <div><h2>احجز ترابيزتك</h2><p class="lead" style="color:#3d2c00">املا البيانات وهنجهز لك رسالة حجز تبعتها أو تقولها في التليفون. الحجز بيتأكد لما المطعم يرد عليك.</p><a class="phone" href="tel:01024267305" dir="ltr">0102 426 7305</a></div>
@@ -323,8 +349,8 @@ form select option{color:#000}form textarea{min-height:84px;resize:vertical}
     <label>اليوم<input id="d" type="date" required></label>
     <label>الساعة<select id="t"></select></label>
     <label>الأفراد<select id="g"></select></label>
-    <label>النوع<select id="o"><option>صالة</option><option>تيك أواي</option><option>دليفري</option></select></label>
-    <label class="full">ملاحظات<textarea id="m" placeholder="مثلًا: صينية العتاولة جاهزة الساعة 8"></textarea></label>
+    <label>المناسبة<select id="o"><option>عادي</option><option>عيد ميلاد</option><option>عزومة عيلة</option><option>شغل</option></select></label>
+    <label class="full">ملاحظات<textarea id="m" placeholder="مثلًا: عايزين صينية العتاولة جاهزة الساعة ٨"></textarea></label>
     <p class="err" id="err" role="alert"></p>
     <div class="full"><button class="btn gold" type="submit" style="width:100%">جهّز رسالة الحجز</button></div>
     <div class="out" id="out"><pre id="msg"></pre><div class="acts"><button class="btn" type="button" id="cp">انسخ الرسالة</button><a class="btn gold" id="sms" href="#">ابعتها SMS</a></div></div>
@@ -333,113 +359,215 @@ form select option{color:#000}form textarea{min-height:84px;resize:vertical}
 </main>
 
 <style>
-footer{border-top:1px solid var(--line);padding:36px 0 28px;color:#8a8478;font-size:13.5px}
+footer{border-top:1px solid var(--line);padding:32px 0 26px;color:#8a8478;font-size:13.5px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
-footer img{width:64px}footer nav{display:flex;gap:16px;flex-wrap:wrap}footer nav a{text-decoration:none;color:#cfc8b8}
+footer img{width:60px}footer nav{display:flex;gap:16px;flex-wrap:wrap}footer nav a{text-decoration:none;color:#cfc8b8}
+/* cart */
+#cbar{position:fixed;z-index:75;bottom:18px;left:50%;transform:translate(-50%,calc(100% + 120px));opacity:0;pointer-events:none;width:min(560px,calc(100% - 24px));background:var(--gold);color:var(--blk);border-radius:20px;box-shadow:0 20px 50px #000b;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 16px;transition:transform .45s cubic-bezier(.2,.9,.2,1.2);border:0;font:inherit;cursor:pointer;text-align:start}
+#cbar.on{transform:translate(-50%,0);opacity:1;pointer-events:auto}
+#cbar .n{background:var(--blk);color:var(--gold);min-width:40px;height:40px;border-radius:14px;display:grid;place-items:center;font:700 18px "IBM Plex Sans Arabic"}
+#cbar .t{flex:1;font-weight:700;line-height:1.3}#cbar .t small{display:block;font-weight:500;font-size:12.5px}
+#cbar .go{background:var(--blk);color:#fff;border-radius:14px;padding:9px 16px;font-weight:700;white-space:nowrap}
+#cbar.bump{animation:bump .4s}@keyframes bump{40%{transform:translate(-50%,0) scale(1.05)}}
+#drawer{position:fixed;inset:0;z-index:92;display:none}
+#drawer.on{display:block}
+#drawer .ov{position:absolute;inset:0;background:#000a;animation:fade .3s}
+@keyframes fade{from{opacity:0}}
+#drawer .pn{position:absolute;inset:0 0 0 auto;width:min(460px,100%);background:#0e0e0e;border-left:1px solid var(--line);display:flex;flex-direction:column;animation:slide .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes slide{from{transform:translateX(100%)}}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--line)}
+.dh h2{font-size:32px;color:var(--gold)}
+.dh button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff33;background:none;color:#fff;font-size:22px;cursor:pointer}
+.dl{flex:1;overflow:auto;padding:10px 18px}
+.ci{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #ffffff12}
+.ci div{flex:1}.ci b{display:block;font-size:15.5px}.ci small{color:var(--mute)}
+.df{padding:14px 18px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:grid;gap:10px}
+.df .row{display:flex;justify-content:space-between;align-items:center}
+.df .tot{font:34px/1 Lalezar,sans-serif;color:var(--gold)}
+.df .f2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.df input,.df select{min-height:46px;padding:6px 12px;font:16px "IBM Plex Sans Arabic";border-radius:12px;border:1px solid #ffffff2a;background:#ffffff0d;color:#fff;width:100%}
+.df select option{color:#000}
+.df .acts{gap:8px}.df .btn{min-height:46px;padding:0 16px;font-size:15px;flex:1}
+.clear{background:none;border:0;color:#ff9b6b;font:inherit;font-size:13.5px;cursor:pointer;justify-self:start;padding:0;min-height:30px}
+@media(max-width:860px){#cbar{bottom:76px}}
 </style>
 <footer><div class="wrap"><img src="img/logo-t.webp" alt="بيت الأسماك"><nav aria-label="روابط"><a href="#home">الرئيسية</a><a href="#menu">المنيو</a><a href="#offers">العروض والصور</a><a href="#visit">الحجز والمكان</a></nav><span>البيانات والصور من صفحة المطعم على دليل أكل مصر.</span></div></footer>
+
+<button type="button" id="cbar" aria-label="افتح طلبك"><span class="n" id="cn">٠</span><span class="t"><span id="ct">٠ ج.م</span><small id="cs">طلبك</small></span><span class="go">شوف الطلب</span></button>
+<div id="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle">
+  <div class="ov" id="dov"></div>
+  <div class="pn">
+    <div class="dh"><h2 id="dtitle">طلبك</h2><button type="button" id="dx" aria-label="اقفل">×</button></div>
+    <div class="dl" id="dlist"></div>
+    <div class="df">
+      <div class="row"><span>الإجمالي التقريبي</span><span class="tot" id="dtot"></span></div>
+      <p class="note" id="dnote" style="margin:0"></p>
+      <div class="f2"><input id="on" placeholder="اسمك" autocomplete="name" aria-label="اسمك"><select id="ot" aria-label="نوع الطلب"><option>دليفري</option><option>تيك أواي</option><option>صالة</option></select></div>
+      <input id="oa" placeholder="العنوان (للدليفري)" autocomplete="street-address" aria-label="العنوان">
+      <p class="err" id="oerr" role="alert" style="margin:0"></p>
+      <div class="acts"><button class="btn" type="button" id="ocp">انسخ الطلب</button><a class="btn gold" id="osms" href="#">ابعته SMS</a></div>
+      <a class="btn" href="tel:01024267305" style="min-height:44px">أو اتصل <span dir="ltr">0102 426 7305</span></a>
+      <button class="clear" type="button" id="oclr">امسح الطلب</button>
+    </div>
+  </div>
+</div>
 
 <script src="data.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i);
+const $=i=>document.getElementById(i),$$=s=>document.querySelectorAll(s);
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ar=s=>String(s).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);   // one digit style everywhere except the phone number
 const num=n=>n.toLocaleString('ar-EG');
-const priceHTML=p=>typeof p==='number'?`<span class="price">${num(p)}<small>ج.م</small></span>`:`<span class="w">${p}</span>`;
-const trayCard=([n,p,d,img])=>{const l=d.split('|');return `<article class="tray"><div class="ph"><img src="img/${img}.webp" alt="${n}" loading="lazy"><span class="pr"><b>${num(p)}</b><small>ج.م</small></span></div><div class="bd"><h3>${n}</h3><ul>${l.slice(0,4).map(x=>`<li>${x}</li>`).join('')}${l.length>4?`<li>+${num(l.length-4)}</li>`:''}</ul><button class="more" type="button" data-full="${l.join('، ')}">كل المكونات</button></div></article>`};
-document.addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;b.parentElement.querySelector('ul').innerHTML=b.dataset.full.split('، ').map(x=>`<li>${x}</li>`).join('');b.remove()});
+const esc=s=>String(s).replace(/"/g,'&quot;');
+
+/* ---- category icons + banner images ---- */
+const IC={
+ fish:'<path d="M2 12c3-5 9-7 14-4l3-3v14l-3-3c-5 3-11 1-14-4z"/><circle cx="7.5" cy="11" r="1" fill="currentColor"/>',
+ shrimp:'<path d="M5 6c6-2 13 1 13 7a5 5 0 0 1-5 5H9"/><path d="M9 18l-3 3M9 18l-3-1"/><path d="M8 9c2 0 4 1 5 3"/><path d="M5 6 2 4"/>',
+ soup:'<path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/>',
+ pot:'<path d="M12 3c-1 0-1 2 0 2s1-2 0-2zM12 5 5 13h14z"/><path d="M3 13h18v2a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/>',
+ tray:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/>',
+ meal:'<circle cx="12" cy="13" r="7"/><path d="M3 4v6M5 4v6M3 7h2M4 10v10M21 4c-2 0-3 2-3 5v3h3v8"/>',
+ rice:'<path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M7 12c0-3 2-5 5-5s5 2 5 5"/><path d="M10 9.5h.01M13 9h.01M12 11h.01"/>',
+ pasta:'<path d="M4 20 18 6"/><path d="M14 4l6 6M12 6l6 6"/><path d="M6 14c3 0 4 4 7 4"/>',
+ salad:'<path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M12 12c0-4 2-7 6-8-1 4-3 7-6 8zM12 12C11 9 9 7 6 7c0 3 2 5 6 5z"/>',
+ starter:'<path d="M4 18h16"/><path d="M6 18a6 6 0 0 1 12 0"/><path d="M12 9V7"/>'};
+const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
+const CAT={'الصواني':['tray','r-tray-waiters'],'الأسماك':['fish','g-grill'],'القشريات':['shrimp','r-shrimp-pan'],'الشوربات':['soup','g-soup'],'طواجن':['pot','g-tagine'],'الوجبات':['meal','r-grill-tray'],'المقبلات':['starter','g-shrimp'],'الأرز':['rice','g-feast'],'المكرونات':['pasta','r-shrimp-cream'],'السلطات':['salad','r-trays-two']};
+
+/* ---- all orderable items: name -> {p, cat} ---- */
+const ITEMS={};
+TRAYS.forEach(t=>ITEMS[t[0]]={p:t[1],cat:'الصواني'});
+Object.entries(MENU).forEach(([c,a])=>a.forEach(r=>ITEMS[r[0]]={p:r[1],cat:c}));
+
+/* ---- cart (kept in this browser only) ---- */
+let cart={};try{cart=JSON.parse(localStorage.getItem('bea-cart')||'{}')}catch(e){}
+for(const k in cart)if(!ITEMS[k])delete cart[k];
+const save=()=>{try{localStorage.setItem('bea-cart',JSON.stringify(cart))}catch(e){}};
+const ctl=k=>{const q=cart[k]||0;return q?`<div class="step" role="group" aria-label="كمية ${esc(k)}"><button type="button" data-inc="${esc(k)}" aria-label="زوّد">+</button><b>${ar(q)}</b><button type="button" data-dec="${esc(k)}" aria-label="قلّل">−</button></div>`:`<button type="button" class="add" data-inc="${esc(k)}" aria-label="أضف ${esc(k)} للطلب">+</button>`};
+const priceHTML=p=>typeof p==='number'?`<span class="price">${num(p)}<small>ج.م</small></span>`:`<span class="wt">${p}</span>`;
+const totals=()=>{let n=0,t=0,w=0;for(const[k,q]of Object.entries(cart)){n+=q;typeof ITEMS[k].p==='number'?t+=ITEMS[k].p*q:w++}return{n,t,w}};
+const refresh=()=>{save();$$('[data-ctl]').forEach(el=>{const k=el.dataset.ctl;el.innerHTML=ctl(k);el.closest('.mi,.tray')?.classList.toggle('in',!!cart[k])});
+ const{n,t,w}=totals();$('cn').textContent=ar(n);$('ct').textContent=num(t)+' ج.م'+(w?' + بالوزن':'');$('cs').textContent=n?'طلبك جاهز يتبعت':'طلبك';
+ $('cbar').classList.toggle('on',n>0);
+ $('dlist').innerHTML=n?Object.entries(cart).map(([k,q])=>{const p=ITEMS[k].p;return `<div class="ci"><div><b>${k}</b><small>${typeof p==='number'?num(p*q)+' ج.م':'بالوزن وسعر السوق'}</small></div><span data-ctl="${esc(k)}">${ctl(k)}</span></div>`}).join(''):'<p class="note" style="padding:20px 0">طلبك فاضي. ضيف من المنيو.</p>';
+ $('dtot').textContent=num(t)+' ج.م';$('dnote').textContent=w?'الأصناف اللي بالوزن هيتحسب سعرها في المطعم حسب الوزن وسعر النهارده.':'الأسعار من المنيو، وممكن تكون غير شاملة الضريبة أو الدليفري.'};
+document.addEventListener('click',e=>{
+ const inc=e.target.closest('[data-inc]'),dec=e.target.closest('[data-dec]'),add=e.target.closest('[data-add]'),more=e.target.closest('.more'),go=e.target.closest('[data-go]');
+ if(inc){const k=inc.dataset.inc;cart[k]=(cart[k]||0)+1;refresh();$('cbar').classList.remove('bump');void $('cbar').offsetWidth;$('cbar').classList.add('bump')}
+ if(dec){const k=dec.dataset.dec;if(--cart[k]<=0)delete cart[k];refresh()}
+ if(add){const k=add.dataset.add;cart[k]=(cart[k]||0)+1;refresh();add.textContent='اتضاف للطلب ✓'}
+ if(more){more.parentElement.querySelector('ul').innerHTML=more.dataset.full.split('|').map(x=>`<li>${ar(x)}</li>`).join('');more.remove()}
+ if(go)cur=go.dataset.go});
+const openD=()=>{$('drawer').classList.add('on');$('dx').focus()},closeD=()=>$('drawer').classList.remove('on');
+$('cbar').onclick=openD;$('dx').onclick=closeD;$('dov').onclick=closeD;
+$('oclr').onclick=()=>{cart={};refresh();closeD()};
+const orderMsg=()=>{const{t,w}=totals();const nm=$('on').value.trim(),tp=$('ot').value,ad=$('oa').value.trim();
+ if(!nm)return $('oerr').textContent='اكتب اسمك',null;if(tp==='دليفري'&&!ad)return $('oerr').textContent='اكتب العنوان للدليفري',null;$('oerr').textContent='';
+ return `طلب من بيت الأسماك طنطا\n${Object.entries(cart).map(([k,q])=>`- ${k} × ${q}`).join('\n')}\nالإجمالي التقريبي: ${t} ج.م${w?' + أصناف بالوزن':''}\nالاسم: ${nm}\nالنوع: ${tp}${ad?'\nالعنوان: '+ad:''}`};
+$('ocp').onclick=()=>{const m=orderMsg();if(m)navigator.clipboard.writeText(m).then(()=>$('ocp').textContent='اتنسخ',()=>$('oerr').textContent='النسخ مش متاح هنا، ابعته SMS أو اتصل')};
+$('osms').onclick=e=>{const m=orderMsg();if(!m){e.preventDefault();return}$('osms').href='sms:01024267305?body='+encodeURIComponent(m)};
+$('ot').onchange=()=>$('oa').style.display=$('ot').value==='دليفري'?'':'none';
+
+/* ---- tray card ---- */
+const trayCard=([n,p,d,img])=>{const l=d.split('|');return `<article class="tray"><div class="ph"><img src="img/${img}.webp" alt="${n}" loading="lazy"></div><div class="bd"><h3>${n}</h3><ul>${l.slice(0,4).map(x=>`<li>${ar(x)}</li>`).join('')}${l.length>4?`<li>+${ar(l.length-4)}</li>`:''}</ul>${l.length>4?`<button class="more" type="button" data-full="${esc(d)}">كل المكونات</button>`:''}<div class="foot">${priceHTML(p)}<span data-ctl="${esc(n)}">${ctl(n)}</span></div></div></article>`};
 
 /* ---- home ---- */
-$('mq').innerHTML=Array(2).fill(['مشوي','سنجاري','مقلي','زيت وليمون','رده','صينية بطاطس','شوربة حمراء','أرز صيادية','طواجن','جمبري بتر فلاي'].map(w=>`<span>${w}</span>`).join('')).join('');
+$('mq').innerHTML=Array(4).fill(['مشوي','سنجاري','مقلي','زيت وليمون','رده','صينية بطاطس','شوربة حمراء','أرز صيادية','طواجن','جمبري بتر فلاي'].map(w=>`<span>${w}</span>`).join('')).join('');
 $('homeTrays').innerHTML=[0,4,6,9].map(i=>trayCard(TRAYS[i])).join('');
 
 /* ---- menu ---- */
-const CATS=['الصواني',...Object.keys(MENU)];
+const CATS=Object.keys(CAT);
 let cur='الصواني';
-$('chips').innerHTML=CATS.map(c=>`<button type="button" role="tab" data-c="${c}" aria-selected="${c===cur}">${c}<span>${num(c==='الصواني'?TRAYS.length:MENU[c].length)}</span></button>`).join('');
+$('chips').innerHTML=CATS.map(c=>`<button type="button" role="tab" data-c="${c}" aria-selected="${c===cur}">${svg(CAT[c][0])}${c}</button>`).join('');
 const norm=s=>s.replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');
-const mi=(r,i,c)=>`<article class="mi" style="animation-delay:${Math.min(i,14)*25}ms"><h3>${r[0]}</h3>${r[2]?`<p>${r[2]}</p>`:''}${c?`<span class="cat">${c}</span>`:''}<div class="row">${priceHTML(r[1])}</div></article>`;
-const drawMenu=()=>{const q=norm($('q').value.trim());let h,cnt;
+const mi=(r,i,c)=>`<article class="mi" style="animation-delay:${Math.min(i,14)*25}ms"><span class="ic">${svg(CAT[c][0])}</span><h3>${r[0]}</h3>${r[2]?`<p>${ar(r[2])}</p>`:''}<div class="foot">${priceHTML(r[1])}<span data-ctl="${esc(r[0])}">${ctl(r[0])}</span></div></article>`;
+const ban=(c,cnt)=>`<div class="cban"><img src="img/${CAT[c][1]}.webp" alt=""><div><span class="ic">${svg(CAT[c][0])}</span><div><h2>${c}</h2><span>${ar(cnt)} صنف</span></div></div></div>`;
+const drawMenu=()=>{const q=norm($('q').value.trim());let h;
  if(q){const hits=[...TRAYS.map(t=>['الصواني',[t[0],t[1],t[2].split('|').join('، ')]]),...Object.entries(MENU).flatMap(([c,a])=>a.map(r=>[c,r]))].filter(([,r])=>norm(r.join(' ')).includes(q));
-  cnt=hits.length;h=`<div class="items">${hits.map(([c,r],i)=>mi(r,i,c)).join('')}</div>`;$('mt').textContent='نتايج البحث'}
- else if(cur==='الصواني'){cnt=TRAYS.length;h=`<div class="tgrid">${TRAYS.map(trayCard).join('')}</div>`;$('mt').textContent=cur}
- else{cnt=MENU[cur].length;h=`<div class="items">${MENU[cur].map((r,i)=>mi(r,i)).join('')}</div>`;$('mt').textContent=cur}
- $('mc').textContent=num(cnt)+' صنف';
- $('mbody').innerHTML=cnt?h:'<p class="empty">مفيش صنف بالاسم ده. جرّب كلمة تانية أو اتصل واسأل.</p>'};
-$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;$('q').value='';$('chips').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));b.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});drawMenu();
- const top=$('menuPage').getBoundingClientRect().top+scrollY-70;if(scrollY>top)scrollTo({top})};
-$('q').oninput=drawMenu;drawMenu();
+  h=hits.length?`<div class="cban" style="height:auto;background:#06213a"><div><span class="ic">${svg('fish')}</span><div><h2>نتايج البحث</h2><span>${ar(hits.length)} صنف</span></div></div></div><div class="items">${hits.map(([c,r],i)=>mi(r,i,c)).join('')}</div>`:'<p class="empty">مفيش صنف بالاسم ده. جرّب كلمة تانية أو اتصل واسأل.</p>'}
+ else if(cur==='الصواني')h=ban(cur,TRAYS.length)+`<div class="tgrid">${TRAYS.map(trayCard).join('')}</div>`;
+ else h=ban(cur,MENU[cur].length)+`<div class="items">${MENU[cur].map((r,i)=>mi(r,i,cur)).join('')}</div>`;
+ $('mbody').innerHTML=h;refresh()};
+const pick=c=>{cur=c;$('q').value='';$('chips').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x.dataset.c===c));drawMenu()};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;pick(b.dataset.c);b.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});
+ const top=$('menuPage').getBoundingClientRect().top+scrollY-parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hh'));if(scrollY>top)scrollTo({top})};
+$('q').oninput=drawMenu;
+
+/* ---- offers: best value trays computed from the menu ---- */
+const cnt=(d,w)=>d.split('|').filter(x=>x.includes(w)).reduce((s,x)=>s+(parseInt(x)||1),0);
+const cheapest=[...TRAYS].sort((a,b)=>a[1]-b[1])[0];
+const shrimpy=[...TRAYS].sort((a,b)=>cnt(b[2],'جمبري')-cnt(a[2],'جمبري'))[0];
+const biggest=[...TRAYS].sort((a,b)=>b[2].split('|').length-a[2].split('|').length)[0];
+const vc=(lbl,t,why)=>`<article class="vcard"><span class="note" style="color:var(--orange);font-weight:700">${lbl}</span><h3>${t[0]}</h3><p>${why}</p><div class="foot">${priceHTML(t[1])}<span data-ctl="${esc(t[0])}">${ctl(t[0])}</span></div></article>`;
+$('vrow').innerHTML=vc('أقل سعر',cheapest,ar(cheapest[2].split('|').slice(0,3).join('، ')))+vc('أكتر جمبري',shrimpy,ar(cnt(shrimpy[2],'جمبري'))+' حباية جمبري بـ ٣ طرق')+vc('أكبر لمّة',biggest,ar(biggest[2].split('|').length)+' صنف في صينية واحدة');
 
 /* ---- gallery ---- */
 const gal=[["r-tray-waiters","فريق المطعم شايلين صينية جمبري وكابوريا"],["r-grill-tray","صينية سمك مشوي سنجاري ومقلي"],["r-shrimp-pan","طاسة جمبري بالصوص الأحمر"],["r-tray-guest","صينية سمك وجمبري مع شوربة حمراء"],["r-trays-two","صينيتين سمك مقلي وكابوريا وجمبري"],["r-shrimp-cream","جمبري بالكريمة"],["r-tray-chef","شيف المطعم وصينية مأكولات بحرية"]];
 $('mas').innerHTML=gal.map(([f,a])=>`<button type="button" data-src="img/${f}.webp"><img src="img/${f}.webp" alt="${a}" loading="lazy"></button>`).join('');
 $('mas').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('lbi').src=b.dataset.src;$('lbi').alt=b.querySelector('img').alt;$('lb').classList.add('on');$('lbx').focus()};
-const closeLb=()=>$('lb').classList.remove('on');$('lbx').onclick=closeLb;$('lb').onclick=e=>{if(e.target.id==='lb')closeLb()};addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
+const closeLb=()=>$('lb').classList.remove('on');$('lbx').onclick=closeLb;$('lb').onclick=e=>{if(e.target.id==='lb')closeLb()};
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeLb();closeD()}});
 
-/* ---- hours, open status (Cairo time) ---- */
+/* ---- hours + status (Cairo time) ---- */
 const days=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
 const cairo=new Date(new Date().toLocaleString('en-US',{timeZone:'Africa/Cairo'}));
-const open=cairo.getHours()>=12,stx=open?'مفتوح دلوقتي لحد 12 بالليل':'مقفول دلوقتي، بنفتح 12 الظهر';
-$('stxt').textContent=stx;$('status').classList.toggle('closed',!open);$('st2').textContent=stx;
-$('hours').innerHTML=days.map((d,i)=>`<tr class="${i===cairo.getDay()?'today':''}"><td>${d}${i===cairo.getDay()?' (النهارده)':''}</td><td>12 م لـ 12 ص</td></tr>`).join('');
+const open=cairo.getHours()>=12,stx=open?'مفتوح دلوقتي لحد ١٢ بالليل':'مقفول دلوقتي، بنفتح ١٢ الظهر';
+$$('.status').forEach(s=>{s.classList.toggle('closed',!open);s.querySelector('.stxt').textContent=stx});
+$('hours').innerHTML=days.map((d,i)=>`<tr class="${i===cairo.getDay()?'today':''}"><td>${d}${i===cairo.getDay()?' (النهارده)':''}</td><td>١٢ م لـ ١٢ ص</td></tr>`).join('');
 
 /* ---- booking ---- */
 const pad=n=>String(n).padStart(2,'0');
-$('t').innerHTML=Array.from({length:23},(_,i)=>{const m=720+i*30,h=Math.floor(m/60),mm=pad(m%60);return `<option value="${pad(h)}:${mm}">${h>12?h-12:h}:${mm} ${h<17?'الظهر':'بالليل'}</option>`}).join('');
-$('g').innerHTML=Array.from({length:20},(_,i)=>`<option>${i+1}</option>`).join('')+'<option>أكتر من 20</option>';$('g').value='4';
+$('t').innerHTML=Array.from({length:23},(_,i)=>{const m=720+i*30,h=Math.floor(m/60),mm=pad(m%60);return `<option value="${pad(h)}:${mm}">${ar((h>12?h-12:h)+':'+mm)} ${h<17?'الظهر':'بالليل'}</option>`}).join('');
+$('g').innerHTML=Array.from({length:20},(_,i)=>`<option value="${i+1}">${ar(i+1)}</option>`).join('')+'<option>أكتر من ٢٠</option>';$('g').value='4';
 const today=`${cairo.getFullYear()}-${pad(cairo.getMonth()+1)}-${pad(cairo.getDate())}`;$('d').min=today;$('d').value=today;
 $('f').onsubmit=e=>{e.preventDefault();const n=$('n').value.trim(),ph=$('ph').value.replace(/\s/g,'');
- const bad=!n?'اكتب اسمك':!/^(\+?20|0)1[0125]\d{8}$/.test(ph)?'اكتب رقم موبايل مصري صحيح (11 رقم بيبدأ بـ 01)':!$('d').value||$('d').value<today?'اختار يوم النهارده أو بعده':'';
+ const bad=!n?'اكتب اسمك':!/^(\+?20|0)1[0125]\d{8}$/.test(ph)?'اكتب رقم موبايل مصري صحيح (١١ رقم بيبدأ بـ 01)':!$('d').value||$('d').value<today?'اختار يوم النهارده أو بعده':'';
  $('err').textContent=bad;if(bad)return;
- const msg=`حجز في بيت الأسماك طنطا\nالاسم: ${n}\nالموبايل: ${ph}\nاليوم: ${$('d').value}\nالساعة: ${$('t').selectedOptions[0].text}\nالأفراد: ${$('g').value}\nالنوع: ${$('o').value}${$('m').value.trim()?'\nملاحظات: '+$('m').value.trim():''}`;
+ const msg=`حجز في بيت الأسماك طنطا\nالاسم: ${n}\nالموبايل: ${ph}\nاليوم: ${$('d').value}\nالساعة: ${$('t').selectedOptions[0].text}\nالأفراد: ${$('g').value}\nالمناسبة: ${$('o').value}${$('m').value.trim()?'\nملاحظات: '+$('m').value.trim():''}`;
  $('msg').textContent=msg;$('sms').href='sms:01024267305?body='+encodeURIComponent(msg);$('out').classList.add('on');$('cp').textContent='انسخ الرسالة'};
 $('cp').onclick=()=>navigator.clipboard.writeText($('msg').textContent).then(()=>$('cp').textContent='اتنسخت',()=>$('cp').textContent='حدد النص وانسخه يدوي');
 
-/* ---- hero dust ---- */
-const cv=$('dust'),cx=cv.getContext('2d');let P=[];
-const size=()=>{cv.width=cv.clientWidth;cv.height=cv.clientHeight;P=Array.from({length:Math.round(cv.width/16)},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:Math.random()*1.8+.4,s:Math.random()*.35+.1,o:Math.random()*.6+.2}))};
-const dro=new ResizeObserver(size);dro.observe(cv);
-const tick=()=>{if(view==='home'){cx.clearRect(0,0,cv.width,cv.height);cx.fillStyle='#ffd45c';for(const p of P){p.y-=p.s;p.x+=Math.sin(p.y/40)*.2;if(p.y<-5)p.y=cv.height+5;cx.globalAlpha=p.o;cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fill()}}if(!RM)requestAnimationFrame(tick)};
-
 /* ---- 3D tilt ---- */
-const tilt=(sel,max)=>{if(RM||!matchMedia('(hover:hover)').matches)return;document.querySelectorAll(sel).forEach(el=>{el.onpointermove=e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;el.style.transform=`rotateY(${(x-.5)*max}deg) rotateX(${(.5-y)*max}deg)`};el.onpointerleave=()=>el.style.transform=''})};
-tilt('.of',10);
+if(!RM&&matchMedia('(hover:hover)').matches)$$('.of,.vcard').forEach(el=>{el.onpointermove=e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;el.style.transform=`rotateY(${(x-.5)*10}deg) rotateX(${(.5-y)*10}deg)`};el.onpointerleave=()=>el.style.transform=''});
 
-/* ---- router: #home #menu #offers #visit ---- */
-const VIEWS=['home','menu','offers','visit'],TITLES={home:'بيت الأسماك طنطا',menu:'المنيو | بيت الأسماك',offers:'العروض والصور | بيت الأسماك',visit:'الحجز والمكان | بيت الأسماك'};
+/* ---- intro doors: open by themselves once ---- */
+let introSeen=false;try{introSeen=sessionStorage.getItem('bea-intro')}catch(e){}
+if(RM||introSeen||location.hash.slice(1)&&location.hash!=='#home')$('intro').classList.add('gone');
+else{setTimeout(()=>$('intro').classList.add('open'),250);setTimeout(()=>$('intro').classList.add('gone'),1700);try{sessionStorage.setItem('bea-intro',1)}catch(e){}}
+
+/* ---- router ---- */
+const VIEWS=['home','menu','offers','visit'],TITLES={home:'بيت الأسماك طنطا',menu:'المنيو واطلب | بيت الأسماك',offers:'العروض والصور | بيت الأسماك',visit:'الحجز والمكان | بيت الأسماك'};
 let view='';
 const route=()=>{const h=location.hash.slice(1),v=VIEWS.includes(h)?h:'home';
- if(v!==view){view=v;document.querySelectorAll('[data-view]').forEach(m=>m.classList.toggle('on',m.dataset.view===v));
-  document.querySelectorAll('.nav a,.tabbar a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  document.title=TITLES[v];scrollTo(0,0);window.ScrollTrigger&&ScrollTrigger.refresh()}};
-addEventListener('hashchange',route);route();tick();
+ if(v==='menu')pick(cur);
+ if(v!==view){view=v;$$('[data-view]').forEach(m=>m.classList.toggle('on',m.dataset.view===v));
+  $$('.nav a,.tabbar a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  document.title=TITLES[v];scrollTo(0,0);window.ScrollTrigger&&setTimeout(()=>ScrollTrigger.refresh(),60)}};
+addEventListener('hashchange',route);drawMenu();route();
 
-/* ---- scroll choreography (home) ---- */
+/* ---- scroll motion (home) ---- */
 if(window.gsap&&window.ScrollTrigger&&!RM){
  gsap.registerPlugin(ScrollTrigger);
- const ht=gsap.timeline({scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom bottom',scrub:1}});
- ht.to('#dr',{xPercent:105,rotateY:-35,duration:.3},0).to('#dl',{xPercent:-105,rotateY:35,duration:.3},0).to('#hint',{opacity:0,duration:.1},0)
-   .fromTo('#hbg',{scale:1.05,filter:'brightness(.55) blur(2px)'},{scale:1.6,filter:'brightness(1) blur(0px)',duration:1,ease:'none'},0)
-   .fromTo('#hcopy',{opacity:0,y:70},{opacity:1,y:0,duration:.3},.25)
-   .fromTo('#fish',{x:'-30vw',rotateY:60,scale:.6},{x:'60vw',rotateY:-30,rotateZ:-8,scale:1.1,duration:1,ease:'none'},0);
- let fy=0;addEventListener('pointermove',e=>{fy=e.clientY/innerHeight-.5},{passive:true});
- gsap.ticker.add(()=>{if(view==='home')gsap.set('#fish',{rotateX:fy*-25,y:fy*40})});
- gsap.to('#mq',{xPercent:40,ease:'none',scrollTrigger:{trigger:'.marq',start:'top bottom',end:'bottom top',scrub:true}});
- gsap.utils.toArray('.rv').forEach(el=>gsap.to(el,{opacity:1,y:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%'}}));
- document.querySelectorAll('[data-n]').forEach(el=>{const o={v:0};el.textContent='0';gsap.to(o,{v:+el.dataset.n,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 92%'},onUpdate:()=>el.textContent=num(Math.round(o.v))})});
+ gsap.to('#hbg',{scale:1.18,yPercent:6,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
+ gsap.to('#hcopy',{y:-60,opacity:.2,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
+ gsap.to('#fish',{x:'-40vw',rotateY:-40,rotateZ:-10,scale:1.2,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:1}});
+ let px=0,py=0;addEventListener('pointermove',e=>{px=e.clientX/innerWidth-.5;py=e.clientY/innerHeight-.5},{passive:true});
+ gsap.ticker.add(()=>{if(view==='home'&&scrollY<innerHeight)gsap.set('#chip',{rotateY:14-px*20,rotateX:6+py*14})});
+ gsap.utils.toArray('.rv').forEach(el=>gsap.to(el,{opacity:1,y:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 92%'}}));
  const dk=gsap.utils.toArray('#deck img');
  gsap.timeline({scrollTrigger:{trigger:'#deck',start:'top 85%',end:'bottom 35%',scrub:1}})
   .fromTo(dk[0],{rotateZ:0,x:0},{rotateZ:-12,x:'-36%',rotateY:18},0).fromTo(dk[1],{rotateZ:0,x:0},{rotateZ:10,x:'34%',y:'6%',rotateY:-18},0).fromTo(dk[2],{scale:.9},{scale:1.04},0);
  ScrollTrigger.matchMedia({'(min-width:861px)':()=>{const tr=$('track');
   gsap.to(tr,{x:()=>tr.scrollWidth-innerWidth,ease:'none',scrollTrigger:{trigger:'#journey',start:'top top',end:'bottom bottom',scrub:1,invalidateOnRefresh:true}})}});
 }else{
- document.querySelectorAll('.door,.hint').forEach(d=>d.style.display='none');
- document.querySelectorAll('.rv').forEach(e=>{e.style.opacity=1;e.style.transform='none'});
- $('hero').style.height='100vh';
+ $$('.rv').forEach(e=>{e.style.opacity=1;e.style.transform='none'});
  if(innerWidth>860){$('journey').style.height='auto';$('track').style.cssText='overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px'}
 }
+console.assert(Object.keys(ITEMS).length===96,'all 96 items orderable');
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
